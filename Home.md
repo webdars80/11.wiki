@@ -1,0 +1,1 @@
+[گام به گام ریاضی دهم](http://webdars.net/tenth-grade-math/)
